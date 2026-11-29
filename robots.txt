@@ -2,5 +2,5 @@ User-agent: *
 Allow: /
 
 Sitemap: https://44ailab.github.io/sitemap.xml
-
-
+Sitemap: https://44ailab.github.io/japan-property-notes/sitemap.xml
+Sitemap: https://44ailab.github.io/surprising-japan/sitemap.xml
