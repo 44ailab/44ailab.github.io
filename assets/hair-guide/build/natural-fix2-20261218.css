@@ -1,3 +1,3 @@
 /* ==== HAIR GUIDE NATURAL fix2 (2026-12-18): orphan wrap only ==== */
 .jtpl-main.hgn .hero .lead{text-wrap:balance}
-.jtpl-main.hgn .hero-side h2{text-wrap:balance}
+.jtpl-main.hgn .hero-side h2,.jtpl-main.hgn .hero-side p{text-wrap:balance}
