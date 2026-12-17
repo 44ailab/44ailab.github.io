@@ -1,0 +1,5 @@
+/* ==== HAIR GUIDE NATURAL fix2 (2026-12-18): overflow + orphan wrap ==== */
+.jtpl-main.hgn{overflow-x:clip}
+.jtpl-main.hgn table,.jtpl-main.hgn img{max-width:100%}
+.jtpl-main.hgn .hero .lead{text-wrap:balance}
+.jtpl-main.hgn .hero-side h2{text-wrap:balance}
