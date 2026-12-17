@@ -1,0 +1,3 @@
+/* ==== Jimdo free footer ad: reflow fix (2026-12-18) ==== */
+.jimdo-free-footer-ad{display:flex;flex-wrap:wrap;align-items:center;max-width:100%}
+.jimdo-free-footer-ad .pull-left{float:none;max-width:100%}
