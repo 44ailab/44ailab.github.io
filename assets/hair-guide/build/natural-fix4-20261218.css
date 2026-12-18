@@ -1,0 +1,2 @@
+/* logo one-line fix4 20261218: keep the HAIR GUIDE. logo on one line */
+.jtpl-logo::before{white-space:nowrap}
